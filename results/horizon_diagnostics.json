@@ -1,0 +1,14 @@
+{
+  "step6500": {
+    "episodes": 10,
+    "all_230": true,
+    "min_steps": 230,
+    "max_steps": 230
+  },
+  "step9000": {
+    "episodes": 10,
+    "all_230": true,
+    "min_steps": 230,
+    "max_steps": 230
+  }
+}

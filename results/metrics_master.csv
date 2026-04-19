@@ -1,0 +1,11 @@
+step,source,episodes,successes,success_rate,summary_json
+1500,quick_sweep_t2,20,0,0.0,/root/autodl-tmp/checkpoints/eval-logs/quick_sweep_t2/step_1500/EVAL-libero_spatial-openvla-2026_04_18-19_41_23--quick-sweep-t2-step1500_summary.json
+2000,quick_sweep_t2,20,0,0.0,/root/autodl-tmp/checkpoints/eval-logs/quick_sweep_t2/step_2000/EVAL-libero_spatial-openvla-2026_04_18-20_01_10--quick-sweep-t2-step2000_summary.json
+2500,quick_sweep_t2,20,0,0.0,/root/autodl-tmp/checkpoints/eval-logs/quick_sweep_t2/step_2500/EVAL-libero_spatial-openvla-2026_04_18-20_20_45--quick-sweep-t2-step2500_summary.json
+3000,quick_sweep_t2,20,0,0.0,/root/autodl-tmp/checkpoints/eval-logs/quick_sweep_t2/step_3000/EVAL-libero_spatial-openvla-2026_04_18-20_40_10--quick-sweep-t2-step3000_summary.json
+3500,quick_sweep_t2,20,0,0.0,/root/autodl-tmp/checkpoints/eval-logs/quick_sweep_t2/step_3500/EVAL-libero_spatial-openvla-2026_04_18-20_59_30--quick-sweep-t2-step3500_summary.json
+4000,quick_sweep_t2,20,0,0.0,/root/autodl-tmp/checkpoints/eval-logs/quick_sweep_t2/step_4000/EVAL-libero_spatial-openvla-2026_04_18-21_18_51--quick-sweep-t2-step4000_summary.json
+4500,quick_sweep_t2,20,0,0.0,/root/autodl-tmp/checkpoints/eval-logs/quick_sweep_t2/step_4500/EVAL-libero_spatial-openvla-2026_04_18-21_38_19--quick-sweep-t2-step4500_summary.json
+5000,quick_sweep_t2,20,0,0.0,/root/autodl-tmp/checkpoints/eval-logs/quick_sweep_t2/step_5000/EVAL-libero_spatial-openvla-2026_04_18-21_57_36--quick-sweep-t2-step5000_summary.json
+6500,EVAL-libero_spatial-openvla-2026_04_19-13_52_24--step6500-ctrl-1trial-video-v3_summary.json,10,0,0.0,/root/autodl-tmp/checkpoints/eval-logs/EVAL-libero_spatial-openvla-2026_04_19-13_52_24--step6500-ctrl-1trial-video-v3_summary.json
+9000,EVAL-libero_spatial-openvla-2026_04_19-18_12_15--step9000-lr1e4-1trial-video_summary.json,10,0,0.0,/root/autodl-tmp/checkpoints/eval-logs/EVAL-libero_spatial-openvla-2026_04_19-18_12_15--step9000-lr1e4-1trial-video_summary.json

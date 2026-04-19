@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Avoid pushing large model binaries to GitHub
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Local temporary artifacts
+checkpoints/
+wandb/
+logs/
